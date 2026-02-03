@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Визитка</string>
+    <string name="name">Владислав Иванов</string>
+    <string name="group">Б23-191-1</string>
+    <string name="email">ivanov.vladislav-2005@yandex.ru</string>
+    <string name="phone">+7 (950) 171-71-27</string>
+    <string name="tg">@vladossik_18</string>
+</resources>

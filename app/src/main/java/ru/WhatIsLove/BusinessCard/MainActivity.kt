@@ -87,7 +87,7 @@ fun ContactInformation(phone: String, tg: String, email: String, modifier: Modif
     }
 }
 
-@Preview(showBackground = true)
+@Preview(showBackground = true, locale = "ru")
 @Composable
 fun BusinessCardPreview(modifier: Modifier = Modifier) {
     BusinessCardTheme {
