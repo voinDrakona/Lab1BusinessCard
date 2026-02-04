@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">BusinessCard</string>
     <string name="name">Vladislav Ivanov</string>
-    <string name="group">Б23-191-1</string>
+    <string name="group">B23-191-1</string>
     <string name="email">ivanov.vladislav-2005@yandex.ru</string>
     <string name="phone">+7 (950) 171-71-27</string>
     <string name="tg">@vladossik_18</string>
